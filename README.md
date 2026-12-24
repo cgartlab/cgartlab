@@ -7,7 +7,7 @@ I explore the intersection of Design, AI, Knowledge Management, and Automation, 
 <!-- BLOG_POSTS_START -->
 ## 📝 Latest Blog Posts / 最新博客文章
 
-*Last Updated: 2026-12-23 20:59:14 UTC*
+*Last Updated: 2026-12-24 04:19:58 UTC*
 
 - [收藏只是搬运，记录才是长进 \- No\.27](https://cgartlab.com/posts/column-27/) — 2026-12-21
 - [给博客换上 Obsidian 同款图表引擎](https://cgartlab.com/posts/obsidian-pele-diagrams/) — 2026-12-20
