@@ -7,7 +7,7 @@ I explore the intersection of Design, AI, Knowledge Management, and Automation, 
 <!-- BLOG_POSTS_START -->
 ## 📝 Latest Blog Posts / 最新博客文章
 
-*Last Updated: 2026-12-24 20:57:47 UTC*
+*Last Updated: 2026-12-25 03:59:40 UTC*
 
 - [审美提升 001/999](https://cgartlab.com/posts/shenmei-001/) — 2026-12-24
 - [收藏只是搬运，记录才是长进 \- No\.27](https://cgartlab.com/posts/column-27/) — 2026-12-21
