@@ -7,13 +7,13 @@ I explore the intersection of Design, AI, Knowledge Management, and Automation, 
 <!-- BLOG_POSTS_START -->
 ## 📝 Latest Blog Posts / 最新博客文章
 
-*Last Updated: 2026-12-27 03:40:43 UTC*
+*Last Updated: 2026-12-27 14:58:18 UTC*
 
+- [审美提升 004/999 泼溅舞者](https://cgartlab.com/posts/shenmei-004/) — 2026-12-27
 - [审美提升 003/999](https://cgartlab.com/posts/shenmei-003/) — 2026-12-26
 - [审美提升 002/999](https://cgartlab.com/posts/shenmei-002/) — 2026-12-25
 - [审美提升 001/999](https://cgartlab.com/posts/shenmei-001/) — 2026-12-24
 - [收藏只是搬运，记录才是长进 \- No\.27](https://cgartlab.com/posts/column-27/) — 2026-12-21
-- [给博客换上 Obsidian 同款图表引擎](https://cgartlab.com/posts/obsidian-pele-diagrams/) — 2026-12-20
 <!-- BLOG_POSTS_END -->
 
 ## Contact
